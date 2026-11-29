@@ -1,6 +1,6 @@
 # 🧸 Toy Store E-Commerce | Power BI Sales & Customer Journey Dashboard
 
-![Dashboard Cover](screenshots/01-cover.png)
+![Dashboard Cover](screenshots/01-cover.png.jpeg)
 
 > End-to-end Power BI analysis of a toy store e-commerce business: $1.94M in revenue tracked from 473K site visits down to 32K buyers, covering sales, products, refunds, marketing channels, and every step of the customer journey.
 
@@ -54,12 +54,12 @@ Every page of the dashboard answers one specific business question:
 ## 📊 Dashboard Tour
 
 ### Cover
-![Cover](screenshots/01-cover.png)
+![Cover](screenshots/01-cover.png.jpeg)
 
 A branded landing page ("Toy Store: Sales Performance Dashboard") with navigation buttons to all four report pages.
 
 ### Page 1: Overview
-![Overview](screenshots/02-overview.png)
+![Overview](screenshots/02-overview.png.jpeg)
 
 - **KPI cards:** Total Revenue **$1.94M**, Total Buyers **32K**, Total Visits **473K**, Refund Rate **5.36%**
 - Revenue by product with a Top Seller crown: **The Original Mr. Fuzzy $1.21M**, The Forever Love Bear $347.70K, The Birthday Sugar Panda $229.26K, The Hudson River Mini Bear $150.49K
@@ -67,7 +67,7 @@ A branded landing page ("Toy Store: Sales Performance Dashboard") with navigatio
 - Monthly revenue trend across the full 2012-2015 period
 
 ### Page 2: Sales & Orders
-![Sales & Orders](screenshots/03-sales-orders.png)
+![Sales & Orders](screenshots/03-sales-orders.png.jpeg)
 
 - **KPI cards:** Average Order Value **$60**, Items per Order **1.24**, Gross Margin **62.7%**, Conversion Rate **6.83%**
 - Total orders by month, with clear seasonality (holiday peak in November-December)
@@ -75,7 +75,7 @@ A branded landing page ("Toy Store: Sales Performance Dashboard") with navigatio
 - Gross profit by month, with a year slicer (2012-2015)
 
 ### Page 3: Customer Journey
-![Customer Journey](screenshots/04-customer-journey.png)
+![Customer Journey](screenshots/04-customer-journey.png.jpeg)
 
 - **KPI cards:** Bounce Rate **44.76%**, Cart Abandonment Rate **65.97%**, Pages per Session **2.51**, Repeat Visitors **16.61%**
 - Full conversion funnel: **Landing 473K → Products 261K → Cart 95K → Shipping 64K → Billing 52K → Thank You 32K (6.83%)**
@@ -84,7 +84,7 @@ A branded landing page ("Toy Store: Sales Performance Dashboard") with navigatio
 - Cart abandonment by marketing channel (roughly 64-66% across all channels)
 
 ### Page 4: Product Analysis
-![Product Analysis](screenshots/05-product-analysis.png)
+![Product Analysis](screenshots/05-product-analysis.png.jpeg)
 
 - **KPI cards:** Units Sold **40K**, Cross-Sell Units **8K**, Cross-Sell Share **19.3%**, Refunded Items **2K**
 - Profit by product: **The Original Mr. Fuzzy** leads with **$738.89K**
