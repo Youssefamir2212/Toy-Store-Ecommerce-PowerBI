@@ -47,7 +47,6 @@ Every page of the dashboard answers one specific business question:
 | Power BI Desktop | Dashboard design & data modeling |
 | DAX | KPIs, funnel & attribution measures |
 | Power Query | Data cleaning & transformation |
-| SQL Server | Source database |
 
 ---
 
